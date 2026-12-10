@@ -19,3 +19,14 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           server-dir: ${{ secrets.FTP_REMOTE_ROOT }}
           local-dir: ./
+          # exclude を指定するとアクションの既定値が上書きされるため、.git* と node_modules も明記する
+          # 開発用ファイル（AI用ルール・設計資料・参考画像）は本番で公開しない
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/node_modules/**
+            .claude/**
+            CLAUDE.md
+            deployment-guide.md
+            docs/**
+            reference/**
