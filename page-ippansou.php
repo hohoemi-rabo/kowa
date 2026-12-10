@@ -144,9 +144,9 @@
 
           <!-- 花なしプラン -->
           <div class="plan-card plan-card--minimal">
-            <div class="plan-card__image plan-card__image--placeholder">
-              <i class="fas fa-image" aria-hidden="true"></i>
-              <span>画像準備中</span>
+            <!-- 花なしプランは祭壇写真がないため、画像枠の代わりに文字パネルで高さを揃える -->
+            <div class="plan-card__image plan-card__image--text">
+              <p class="plan-card__image-catch">お花を飾らない、<br>シンプルなご葬儀</p>
             </div>
             
             <div class="plan-card__header">
