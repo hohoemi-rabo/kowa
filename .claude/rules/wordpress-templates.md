@@ -58,7 +58,9 @@ paths:
 ## SEO / meta情報
 
 - 本番ドメイン: `https://mh-kowa.com/`
-- canonical / OG URL: `home_url()` で動的生成（ページごとに変化）
+- canonical: WordPress 本体の `rel_canonical()` に任せる（header.php に直接書かない。二重出力・404での誤出力になるため）
+- OG URL: `home_url()` で動的生成（ページごとに変化）
+- http→https / www なし への統一: 本番 WordPress ルートの `.htaccess` で 301（テーマのデプロイ対象外。ロリポップFTPで直接管理）
 - OG/Twitter タイトル: `wp_title()` で動的生成
 - OG画像: `logo.png`（専用og-image.jpgは未作成）
 - JSON-LD: Organization + FuneralHome + WebSite + BreadcrumbList

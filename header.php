@@ -8,7 +8,7 @@
     <meta name="author" content="株式会社光和">
     <meta name="robots" content="index, follow">
     <meta name="googlebot" content="index, follow">
-    <link rel="canonical" href="<?php echo esc_url(home_url(add_query_arg(array(), $wp->request) ? '/' . add_query_arg(array(), $wp->request) . '/' : '/')); ?>">
+    <?php /* canonical は WordPress 本体の rel_canonical()（wp_head）が固定ページに出力するため、ここでは出さない（重複と404での誤出力を防ぐ） */ ?>
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
