@@ -496,14 +496,15 @@
                 </header>
 
                 <!-- Halls Section -->
-                <div class="facilities__halls">
+                <!--
+                    施設画像が揃うまでは画像枠を置かず、文字情報だけの3列カードで表示する。
+                    画像を用意したら: 各ホールのギャラリーのコメントを解除し、
+                    下の facilities__halls--no-image クラスを外すと元の「画像＋説明」の2列レイアウトに戻る。
+                -->
+                <div class="facilities__halls facilities__halls--no-image">
                     <!-- Main Hall -->
                     <article class="hall-card hall-card--main" data-hall="main">
-                        <!-- TODO: 画像が用意でき次第、以下のコメントを解除してプレースホルダーを削除 -->
-                        <div class="hall-card__gallery hall-card__gallery--placeholder">
-                            <i class="fas fa-image" aria-hidden="true"></i>
-                            <span>画像準備中</span>
-                        </div>
+                        <!-- TODO: 画像が用意でき次第、以下のギャラリーのコメントを解除する -->
                         <!-- 画像用意後に復元するギャラリー
                         <div class="hall-card__gallery">
                             <div class="hall-card__main-image">
@@ -569,11 +570,7 @@
 
                     <!-- Middle Hall -->
                     <article class="hall-card hall-card--middle" data-hall="middle">
-                        <!-- TODO: 画像が用意でき次第、以下のコメントを解除してプレースホルダーを削除 -->
-                        <div class="hall-card__gallery hall-card__gallery--placeholder">
-                            <i class="fas fa-image" aria-hidden="true"></i>
-                            <span>画像準備中</span>
-                        </div>
+                        <!-- TODO: 画像が用意でき次第、以下のギャラリーのコメントを解除する -->
                         <!-- 画像用意後に復元するギャラリー
                         <div class="hall-card__gallery">
                             <div class="hall-card__main-image">
@@ -639,11 +636,7 @@
 
                     <!-- Multi-purpose Hall -->
                     <article class="hall-card hall-card--multi" data-hall="multi">
-                        <!-- TODO: 画像が用意でき次第、以下のコメントを解除してプレースホルダーを削除 -->
-                        <div class="hall-card__gallery hall-card__gallery--placeholder">
-                            <i class="fas fa-image" aria-hidden="true"></i>
-                            <span>画像準備中</span>
-                        </div>
+                        <!-- TODO: 画像が用意でき次第、以下のギャラリーのコメントを解除する -->
                         <!-- 画像用意後に復元するギャラリー
                         <div class="hall-card__gallery">
                             <div class="hall-card__main-image">

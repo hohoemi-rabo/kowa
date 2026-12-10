@@ -1858,28 +1858,6 @@
   border-bottom: 1px solid rgba(0, 0, 0, 0.05);
 }
 
-/* 施設画像準備中のスタイル */
-.hall-card__gallery--placeholder {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  aspect-ratio: 16 / 10;
-  color: #9ca3af;
-  gap: var(--spacing-3);
-}
-
-.hall-card__gallery--placeholder i {
-  font-size: 3rem;
-  opacity: 0.5;
-}
-
-.hall-card__gallery--placeholder span {
-  font-size: var(--font-size-base);
-  font-weight: 600;
-  letter-spacing: 1px;
-}
-
 .hall-card__main-image {
   position: relative;
   overflow: hidden;
@@ -2270,10 +2248,6 @@
   .hall-card__gallery {
     height: 250px;
   }
-  .hall-card__gallery--placeholder {
-    height: auto;
-    text-align: center;
-  }
 }
 
 @media (min-width: 768px) and (max-width: 1023px) {
@@ -2297,6 +2271,37 @@
   }
   .hall-card--middle .hall-card__content {
     order: 1;
+  }
+}
+
+/* 施設画像が揃うまでの暫定レイアウト（画像枠なし・文字情報のみ）
+   画像を用意したら front-page.php の facilities__halls--no-image を外せば元に戻る */
+.facilities__halls--no-image {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-8);
+}
+
+.facilities__halls--no-image .hall-card {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0;
+  border-top: 3px solid var(--color-primary-100);
+}
+
+.facilities__halls--no-image .hall-card__content {
+  flex: 1;
+  padding: var(--spacing-8) var(--spacing-6);
+}
+
+@media (min-width: 1024px) {
+  .facilities__halls--no-image {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* 3列では幅が狭いため、特徴リストは1列にする */
+  .facilities__halls--no-image .hall-card__features {
+    grid-template-columns: 1fr;
   }
 }
 

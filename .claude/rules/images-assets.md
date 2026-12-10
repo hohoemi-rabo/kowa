@@ -41,7 +41,7 @@ images/
 
 画像未配置箇所は CSS + Font Awesome でプレースホルダー実装:
 - `.plan-card__image--placeholder` (home.css, plan.css)
-- `.hall-card__gallery--placeholder`
+- 施設ギャラリー（トップ）: 画像が揃うまで枠ごと非表示。`facilities__halls--no-image` で文字のみの3列カード表示
 
 写真が今後も用意されないプランは「画像準備中」ではなく文字パネルにする:
 - `.plan-card__image--text` + `.plan-card__image-catch`（components/cards.css、全ページ共通）
