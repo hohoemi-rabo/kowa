@@ -27,9 +27,8 @@
         <div class="plans__grid">
           <!-- 雪月花プラン -->
           <div class="plan-card plan-card--premium">
-            <div class="plan-card__image plan-card__image--placeholder">
-              <i class="fas fa-image" aria-hidden="true"></i>
-              <span>画像準備中</span>
+            <div class="plan-card__image">
+              <img src="<?php echo esc_url( get_theme_file_uri( 'images/plans/setugekka.webp' ) ); ?>" alt="雪月花プランの祭壇" width="1200" height="503" loading="lazy" decoding="async">
             </div>
             
             <div class="plan-card__header">
@@ -67,9 +66,8 @@
 
           <!-- 花水木プラン -->
           <div class="plan-card plan-card--standard">
-            <div class="plan-card__image plan-card__image--placeholder">
-              <i class="fas fa-image" aria-hidden="true"></i>
-              <span>画像準備中</span>
+            <div class="plan-card__image">
+              <img src="<?php echo esc_url( get_theme_file_uri( 'images/plans/hanamizuki.webp' ) ); ?>" alt="花水木プランの祭壇" width="1200" height="507" loading="lazy" decoding="async">
             </div>
             
             <div class="plan-card__header">
@@ -107,9 +105,8 @@
 
           <!-- 胡蝶蘭プラン -->
           <div class="plan-card plan-card--basic">
-            <div class="plan-card__image plan-card__image--placeholder">
-              <i class="fas fa-image" aria-hidden="true"></i>
-              <span>画像準備中</span>
+            <div class="plan-card__image">
+              <img src="<?php echo esc_url( get_theme_file_uri( 'images/plans/kochouran.webp' ) ); ?>" alt="胡蝶蘭プランの祭壇" width="1200" height="506" loading="lazy" decoding="async">
             </div>
             
             <div class="plan-card__header">
