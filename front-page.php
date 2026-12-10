@@ -378,9 +378,9 @@
 
                             <!-- 火葬プラン -->
                             <article class="plan-card" data-plan="kasou">
-                                <div class="plan-card__image plan-card__image--placeholder">
-                                    <i class="fas fa-image" aria-hidden="true"></i>
-                                    <span>画像準備中</span>
+                                <!-- 火葬プランは祭壇写真がないため、画像枠の代わりに文字パネルで高さを揃える -->
+                                <div class="plan-card__image plan-card__image--text">
+                                    <p class="plan-card__image-catch">ご火葬のみの、<br>心静かなお見送り</p>
                                 </div>
                                 <div class="plan-card__category">火葬</div>
                                 <div class="plan-card__header">

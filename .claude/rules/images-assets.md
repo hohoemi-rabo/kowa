@@ -43,6 +43,10 @@ images/
 - `.plan-card__image--placeholder` (home.css, plan.css)
 - `.hall-card__gallery--placeholder`
 
+写真が今後も用意されないプランは「画像準備中」ではなく文字パネルにする:
+- `.plan-card__image--text` + `.plan-card__image-catch`（components/cards.css、全ページ共通）
+- 使用箇所: 一般葬「花なし」、トップ「火葬プラン」
+
 ## バナー配置ルール
 
 - 外部リンクバナー: `target="_blank" rel="noopener noreferrer"` を付与
