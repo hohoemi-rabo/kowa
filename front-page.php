@@ -294,10 +294,9 @@
                             </article>
 
                             <!-- 家族葬プラン -->
-                            <article class="plan-card" data-plan="hanamizuki">
-                                <div class="plan-card__image plan-card__image--placeholder">
-                                    <i class="fas fa-image" aria-hidden="true"></i>
-                                    <span>画像準備中</span>
+                            <article class="plan-card" data-plan="hikari">
+                                <div class="plan-card__image">
+                                    <img src="<?php echo esc_url( get_theme_file_uri( 'images/plans/hikari.webp' ) ); ?>" alt="光プランの祭壇" width="1200" height="577" loading="lazy" decoding="async">
                                 </div>
                                 <div class="plan-card__category">家族葬</div>
                                 <div class="plan-card__header">
@@ -378,7 +377,7 @@
                             </article>
 
                             <!-- 火葬プラン -->
-                            <article class="plan-card" data-plan="kochouran">
+                            <article class="plan-card" data-plan="kasou">
                                 <div class="plan-card__image plan-card__image--placeholder">
                                     <i class="fas fa-image" aria-hidden="true"></i>
                                     <span>画像準備中</span>

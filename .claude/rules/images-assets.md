@@ -17,7 +17,7 @@ images/
 ├── facilities/multi-hall/  # 多目的ホール（4枚）
 ├── facilities/parking/     # 駐車場（1枚）
 ├── facilities/flowers/     # 生花（3枚: 12.jpg, 13.JPG, 14.jpg）
-├── plans/                  # プラン祭壇画像（WebP, 幅1200px: setugekka/hanamizuki/kochouran.webp）
+├── plans/                  # プラン祭壇画像（WebP, 幅1200px: setugekka/hanamizuki/kochouran/hikari.webp）
 ├── hikari.png / nagomi.png # プラン内容図
 ├── favicon.png             # ファビコン・Apple Touch Icon
 ├── logo.png                # ヘッダーロゴマーク

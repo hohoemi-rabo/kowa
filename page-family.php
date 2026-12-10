@@ -27,9 +27,8 @@
         <div class="plans__grid">
           <!-- 光プラン -->
           <div class="plan-card plan-card--premium">
-            <div class="plan-card__image plan-card__image--placeholder">
-              <i class="fas fa-image" aria-hidden="true"></i>
-              <span>画像準備中</span>
+            <div class="plan-card__image">
+              <img src="<?php echo esc_url( get_theme_file_uri( 'images/plans/hikari.webp' ) ); ?>" alt="光プランの祭壇" width="1200" height="577" loading="lazy" decoding="async">
             </div>
             
             <div class="plan-card__header">
