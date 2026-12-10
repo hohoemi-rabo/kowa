@@ -35,7 +35,18 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - フロントページ: `http://localhost/`
 - 管理画面: `http://localhost/wp-admin/`
 - デバッグログ: `wp-content/debug.log`
+- 本番: `https://mh-kowa.com/`
 - デプロイ: GitHub Actions + FTP（mainプッシュで自動デプロイ → ロリポップ）
+  - 開発用ファイル（`.claude/`, `CLAUDE.md`, `deployment-guide.md`, `docs/`, `reference/`）は `.github/workflows/deploy.yml` の `exclude` で本番に上げない。新しい開発用ファイルを追加したら exclude にも追加する
+  - サーバー上の `.ftp-deploy-sync-state.json` はデプロイの同期記録なので削除しない
+- http→https / www なしへの統一: 本番 WordPress ルートの `.htaccess` で301リダイレクト（テーマ外のため、変更はロリポップFTPで直接）
+- コミット用メール: リポジトリ設定で GitHub の noreply アドレスを使用（GitHub側のメール非公開設定により、個人アドレスのコミットはプッシュが拒否される）
+
+## 画像の追加手順
+
+- プラン画像は `images/plans/<プラン識別名>.webp`（例: setugekka, hanamizuki, kochouran, hikari, nagomi）
+- 受け取った画像は WebP・幅1200px程度に縮小してから配置（元画像は数MBのことが多い）
+- 写真が今後も用意されないカードは「画像準備中」にせず文字パネル（`.plan-card__image--text`）にする
 
 ## ルール構成 (.claude/rules/)
 
