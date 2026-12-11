@@ -144,9 +144,9 @@
 
           <!-- 花なしプラン -->
           <div class="plan-card plan-card--minimal">
-            <!-- 花なしプランは祭壇写真がないため、画像枠の代わりに文字パネルで高さを揃える -->
-            <div class="plan-card__image plan-card__image--text">
-              <p class="plan-card__image-catch">お花を飾らない、<br>シンプルなご葬儀</p>
+            <!-- 花なしプランは光プランと同じ祭壇画像を使用（先方指示） -->
+            <div class="plan-card__image">
+              <img src="<?php echo esc_url( get_theme_file_uri( 'images/plans/hikari.webp' ) ); ?>" alt="花なしプランの祭壇" width="1200" height="577" loading="lazy" decoding="async">
             </div>
             
             <div class="plan-card__header">

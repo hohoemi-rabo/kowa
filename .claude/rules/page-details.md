@@ -21,7 +21,7 @@ paths:
 
 ## page-ippansou.php（一般葬プラン）
 
-- 4プランカード: 雪月花・花水木・胡蝶蘭＝実画像（images/plans/）、花なし＝文字パネル（写真なし）
+- 4プランカード: 雪月花・花水木・胡蝶蘭＝実画像（images/plans/）、花なし＝光プランと同じ hikari.webp（先方指示）
 - 基本サービス: 6カード横並び固定（flex-wrap: nowrap、flex: 1 1 0）
 - おすすめPOINT 3: アイコン `fa-book-open`
 - `.other-plan-link--ippansou` で家族葬へのリンク
